@@ -1,0 +1,12 @@
+{
+  "name": "conventional-commits",
+  "description": "Writes clear commit messages that follow the Conventional Commits specification from your staged changes.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Loïc Midavaine (Marinos33)"
+  },
+  "homepage": "https://github.com/Marinos33/llm-marketplace/tree/main/plugins/conventional-commits",
+  "repository": "https://github.com/Marinos33/llm-marketplace",
+  "license": "MIT",
+  "keywords": ["git", "commit", "conventional-commits"]
+}
