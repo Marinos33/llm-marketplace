@@ -1,37 +1,36 @@
 # LLM Marketplace
 
-A plugin marketplace for [Claude Code](https://code.claude.com) and other LLM coding agents: skills, commands and workflows I use for day-to-day development, packaged so anyone can install them.
+Claude Code plugin marketplace for commit messages, code review, .NET, planning and documentation.
 
-## Install
+## Add the marketplace
 
-Add the marketplace once:
-
-```bash
+```
 /plugin marketplace add Marinos33/llm-marketplace
 ```
 
-Then install any plugin from it:
+## Install a plugin
 
-```bash
+```
 /plugin install conventional-commits@marinos33
+/plugin install fullstack-code-review@marinos33
+/plugin install dotnet-modernize@marinos33
+/plugin install tech-doc@marinos33
 ```
 
 ## Plugins
 
-| Plugin | What it does |
+| Plugin | Description |
 | --- | --- |
-| [conventional-commits](plugins/conventional-commits) | Writes commit messages that follow the [Conventional Commits](https://www.conventionalcommits.org) specification from your staged changes. |
+| [conventional-commits](plugins/conventional-commits) | Writes commit messages that follow the [Conventional Commits](https://www.conventionalcommits.org) specification from your staged changes. Skill: `commit-message` (`/conventional-commits:commit-message`). |
+| [fullstack-code-review](plugins/fullstack-code-review) | One review workflow for .NET, Angular, React, Vue, Node, Python, PHP, Java/Kotlin, Android, Go and Rust: detect the stack, review, report, then on request place TODOs, write the review document or fix the findings in a tested loop. Other stacks are reported but not reviewed. Skill: `review` (`/fullstack-code-review:review [scope] [report, document or fix]`). Agents: one per stack (`dotnet-engineer`, `react-engineer`, `python-engineer`...), each with a read-only review mode and an implement mode, plus `review-doc-filler`. |
+| [dotnet-modernize](plugins/dotnet-modernize) | Write, review and modernize C# for the .NET version the project targets. Detects the target framework and C# version, applies only the features available there (up to C# 14 / .NET 10 and C# 15 / .NET 11), and gives the fallback for newer ones. Skill: `modernize` (`/dotnet-modernize:modernize`). |
+| [tech-doc](plugins/tech-doc) | From requirements to tickets to documentation, as Markdown files, no external service. Planning skills: `functional-analysis` (requirements in any form → user stories, HTML mockups), `technical-analysis` (exploration, then a clean implementation guide), `requirements-to-tickets` (staged, gated process to a validated ticket document, for any tracker). Documentation skills: `write-doc` (documents an API, background job or web app from its code), `mermaid-diagram` (adds, fixes or checks diagrams), `grill-doc` (challenges an existing document). Agent: `technical-writer`. See its [README](plugins/tech-doc/README.md). |
 
-More plugins will be added over time.
+## Adding a new plugin
 
-## Structure
-
-```text
-.claude-plugin/marketplace.json   # marketplace catalog
-plugins/<plugin>/
-  .claude-plugin/plugin.json      # plugin manifest
-  skills/<skill>/SKILL.md         # skills shipped by the plugin
-```
+1. Create `plugins/<plugin-name>/.claude-plugin/plugin.json` (only `name` is required). Set `version` there and nowhere else, and change it at each release: installed copies only update when it changes.
+2. Drop `agents/`, `commands/`, `skills/` under that same plugin directory — auto-discovered by convention.
+3. Register it in [.claude-plugin/marketplace.json](.claude-plugin/marketplace.json) with a `name`, `source` (relative path), and `description`.
 
 ## License
 
