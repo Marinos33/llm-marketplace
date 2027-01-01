@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "marinos33",
-  "description": "Plugins for Claude Code and other LLM coding agents by Marinos33: skills, commands and workflows for day-to-day development.",
+  "description": "Claude Code plugins: commit messages, multi-stack code review, C# modernization, and requirements, analyses, tickets and technical documentation.",
   "owner": {
     "name": "Loïc Midavaine (Marinos33)"
   },
@@ -9,13 +9,27 @@
     {
       "name": "conventional-commits",
       "description": "Writes clear commit messages that follow the Conventional Commits specification from your staged changes.",
-      "version": "0.1.0",
       "author": {
         "name": "Loïc Midavaine (Marinos33)"
       },
       "source": "./plugins/conventional-commits",
       "category": "development",
       "homepage": "https://github.com/Marinos33/llm-marketplace/tree/main/plugins/conventional-commits"
+    },
+    {
+      "name": "fullstack-code-review",
+      "source": "./plugins/fullstack-code-review",
+      "description": "One review workflow for .NET, Angular, React, Vue, Node, Python, PHP, Java/Kotlin, Android, Go and Rust, with automatic stack detection: review, report, TODOs and review document, tested fix loop (skill: review; agents: one engineer agent per stack, review-doc-filler)."
+    },
+    {
+      "name": "dotnet-modernize",
+      "source": "./plugins/dotnet-modernize",
+      "description": "Write, review and modernize C# for the .NET version the project targets: detects the target framework and C# version, then applies only what is available, up to C# 14 / .NET 10 and C# 15 / .NET 11 (skill: modernize)."
+    },
+    {
+      "name": "tech-doc",
+      "source": "./plugins/tech-doc",
+      "description": "From requirements to tickets to documentation, as Markdown files, with no external service required. Planning: functional-analysis, technical-analysis, requirements-to-tickets. Documentation: write-doc (documents an API, background job or web app from its code), mermaid-diagram (adds/fixes diagrams), grill-doc (challenges an existing document). Agent: technical-writer (drafts documents and Mermaid diagrams)."
     }
   ]
 }

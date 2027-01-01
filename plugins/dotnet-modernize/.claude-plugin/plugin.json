@@ -1,0 +1,13 @@
+{
+  "name": "dotnet-modernize",
+  "displayName": ".NET Modernize",
+  "description": "Write, review and modernize C# code for the .NET version the project targets, up to C# 14 / .NET 10 and C# 15 / .NET 11 (skill: modernize).",
+  "version": "2.0.0",
+  "author": {
+    "name": "Loïc Midavaine (Marinos33)"
+  },
+  "homepage": "https://github.com/Marinos33/llm-marketplace/tree/main/plugins/dotnet-modernize",
+  "repository": "https://github.com/Marinos33/llm-marketplace",
+  "license": "MIT",
+  "keywords": ["csharp", "dotnet", "modernization", "refactoring"]
+}

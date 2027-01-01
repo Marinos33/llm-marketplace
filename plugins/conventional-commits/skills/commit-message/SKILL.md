@@ -17,11 +17,12 @@ Extra context from the user, if any: $ARGUMENTS
    - `fix`: a bug fix
    - `refactor`: a code change that neither fixes a bug nor adds a feature
    - `perf`: a performance improvement
+   - `revert`: reverts an earlier commit; give its hash in the footer (`Refs: <hash>`)
    - `docs`, `test`, `build`, `ci`, `style`, `chore`: changes limited to that area
 4. Write the message:
-   - Header: `type(scope): summary`, scope optional, summary in the imperative mood, lower case, no final period, 72 characters at most.
+   - Header: `type(scope): summary`, scope optional, with `!` before the colon for a breaking change (`feat(api)!: ...`), summary in the imperative mood, lower case, no final period, 72 characters at most.
    - Body (when the change is not obvious): what changed and why, wrapped at 72 characters, as short bullet points when there are several changes.
-   - Footer: `BREAKING CHANGE: ...` when the change breaks a public API or behavior, and issue references such as `Refs #123` when the user gave one.
+   - Footer: `BREAKING CHANGE: ...` when the change breaks a public API or behavior (always with the `!`), and issue references such as `Refs #123` when the user gave one.
 5. Show the message in a code block. Only run `git commit` if the user asked you to commit.
 
 ## Example

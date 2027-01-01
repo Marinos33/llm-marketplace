@@ -1,0 +1,13 @@
+{
+  "name": "tech-doc",
+  "displayName": "Tech Doc",
+  "description": "From requirements to tickets to documentation, as Markdown files, with no external service required. Planning: functional-analysis, technical-analysis, requirements-to-tickets. Documentation: write-doc (documents an API, background job or web app from its code), mermaid-diagram (adds/fixes diagrams), grill-doc (challenges an existing document). Agent: technical-writer (drafts documents and Mermaid diagrams).",
+  "version": "2.0.0",
+  "author": {
+    "name": "Loïc Midavaine (Marinos33)"
+  },
+  "homepage": "https://github.com/Marinos33/llm-marketplace/tree/main/plugins/tech-doc",
+  "repository": "https://github.com/Marinos33/llm-marketplace",
+  "license": "MIT",
+  "keywords": ["documentation", "requirements", "technical-analysis", "tickets", "mermaid"]
+}
