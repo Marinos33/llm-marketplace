@@ -1,0 +1,13 @@
+{
+  "name": "fullstack-code-review",
+  "displayName": "Full-stack Code Review",
+  "description": "One code review workflow for .NET, Angular, React, Vue, Node, Python, PHP, Java/Kotlin, Android, Go and Rust: detects the stack, reviews with the matching agents, reports verified findings, then on request places TODOs, writes the review document or fixes the findings in a tested loop.",
+  "version": "2.0.0",
+  "author": {
+    "name": "Loïc Midavaine (Marinos33)"
+  },
+  "homepage": "https://github.com/Marinos33/llm-marketplace/tree/main/plugins/fullstack-code-review",
+  "repository": "https://github.com/Marinos33/llm-marketplace",
+  "license": "MIT",
+  "keywords": ["code-review", "dotnet", "angular", "react", "vue", "node", "python", "php", "java", "android", "go", "rust"]
+}
