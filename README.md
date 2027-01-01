@@ -17,6 +17,15 @@ Claude Code plugin marketplace for commit messages, code review, .NET, planning 
 /plugin install tech-doc@marinos33
 ```
 
+## Use the skills in another agent
+
+The [skills CLI](https://skills.sh) installs the skills alone, without the agents that come with a plugin:
+
+```sh
+npx skills add Marinos33/llm-marketplace --list
+npx skills add Marinos33/llm-marketplace --skill commit-message
+```
+
 ## Plugins
 
 | Plugin | Description |
